@@ -2,7 +2,7 @@
 <img src="assets/logo.jpg" alt="Логотип Карта тривог" width="140" />
 
 
-  <h1>🚨 Карта тривог (Android)</h1>
+  <h1>🚨 DIDI ALERTS (Android)</h1>
 
   <!-- Анімований підзаголовок -->
   <a href="https://github.com/sppokiyy/tryvoha-releases/releases/latest">
