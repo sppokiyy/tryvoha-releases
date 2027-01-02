@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="logo.jpg" alt="Логотип Карта тривог" width="140" />
+<img src="Assets/logo.jpg" alt="Логотип Карта тривог" width="140" />
+
 
   <h1>🚨 Карта тривог (Android)</h1>
 
